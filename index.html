@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#dfe4ec">
+  <title>Embossed Circle Button Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Embossed circle button animation</h1>
+    <section class="demo-card" aria-label="CSS button animation demo">
+      <div class="demo-area">
+        <h2 id="effectName">Electric Pulse</h2>
+        <button class="demo-button effect-6" id="demoButton" type="button" aria-label="Preview Electric Pulse">
+          <span id="buttonIcon" aria-hidden="true">⚡</span>
+        </button>
+        <div class="controls">
+          <button class="nav-button" id="previous" type="button" aria-label="Previous animation">←</button>
+          <output id="counter" aria-live="polite">06 / 10</output>
+          <button class="nav-button" id="next" type="button" aria-label="Next animation">→</button>
+        </div>
+      </div>
+      <div class="code-panel">
+        <pre><code id="cssCode"></code></pre>
+      </div>
+    </section>
+    <p class="tip">Hover or tap the center button to preview its animation. Use the arrows to browse.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
